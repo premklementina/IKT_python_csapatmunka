@@ -22,5 +22,5 @@ def rendelesek_betoltese(forras="ikt_projekt/rendelesek.txt"):
 def rendelesek_mentese(rendelesek,cel="ikt_projekt/rendelesek.txt"):
     with open(cel, "w", encoding="utf-8") as celfajl:
         for i in rendelesek:
-             sor = f"{r['id']};{r['nev']};{r['termek']};{r['mennyiseg']};{r['egysegar']};{r['vegosszeg']};{r['datum']};{r['allapot']}\n"
+             sor = f"{i['id']};{i['nev']};{i['termek']};{i['mennyiseg']};{i['egysegar']};{i['vegosszeg']};{i['datum']};{i['allapot']}\n"
              celfajl.write(sor)

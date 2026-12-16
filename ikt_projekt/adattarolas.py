@@ -1,3 +1,4 @@
+
 def rendelesek_betoltese(forras="ikt_projekt/rendelesek.txt"):
     rendelesek=[]
     with open (forras,"r", encoding="utf-8") as forrasfajl:
@@ -17,3 +18,9 @@ def rendelesek_betoltese(forras="ikt_projekt/rendelesek.txt"):
     return rendelesek
 
 #print(rendelesek_betoltese())
+
+def rendelesek_mentese(rendelesek,cel="ikt_projekt/rendelesek.txt"):
+    with open(cel, "w", encoding="utf-8") as celfajl:
+        for i in rendelesek:
+             sor = f"{r['id']};{r['nev']};{r['termek']};{r['mennyiseg']};{r['egysegar']};{r['vegosszeg']};{r['datum']};{r['allapot']}\n"
+             celfajl.write(sor)
